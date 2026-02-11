@@ -1,0 +1,66 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+
+# Visual Studio Code
+.vscode/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# API Keys and Secrets
+appsettings.Development.json
+appsettings.*.json
+*.env
+.env
+secrets.json
+API_KEY
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/packages/*
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+
+# Test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Backup & report files
+*.bak
+*.cache
+*.ilk
+*.log
+*.tlog
+*.tmp
+
+# Exported CSV files (optional - uncomment if you don't want to track exports)
+# JobFinder_Results_*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
